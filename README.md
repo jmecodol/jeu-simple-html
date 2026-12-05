@@ -6,6 +6,7 @@ Le projet contient maintenant un **menu principal** à la racine (`index.html`) 
 - **Lucioles Jumelles** (nouveau jeu coop multi-touch) dans `games/lucioles-jumelles/`
 - **Pulse City Duel** (duel tactique a trajectoires et suppression en cascade) dans `games/pulse-city-duel/`
 - **Mario Duo** (clone plateforme 2 joueurs style Mario Bros) dans `games/mario-duo/`
+- **Le Jeu des Croissants** (duel 2 joueurs : rattraper les croissants, éviter les brûlés) dans `games/jeu-des-croissants/`
 
 ---
 
